@@ -1,0 +1,4 @@
+*.exe
+.vscode
+part1_output.txt
+part2_output.txt
